@@ -1,0 +1,36 @@
+D:\AppsVisualStudio\Academia\Academia\bin\Debug\Academia.exe.config
+D:\AppsVisualStudio\Academia\Academia\bin\Debug\Academia.exe
+D:\AppsVisualStudio\Academia\Academia\bin\Debug\Academia.pdb
+D:\AppsVisualStudio\Academia\Academia\obj\Debug\Academia.csproj.AssemblyReference.cache
+D:\AppsVisualStudio\Academia\Academia\obj\Debug\Academia.FrmMenu.resources
+D:\AppsVisualStudio\Academia\Academia\obj\Debug\Academia.FrmEquip.resources
+D:\AppsVisualStudio\Academia\Academia\obj\Debug\Academia.Properties.Resources.resources
+D:\AppsVisualStudio\Academia\Academia\obj\Debug\Academia.csproj.GenerateResource.cache
+D:\AppsVisualStudio\Academia\Academia\obj\Debug\Academia.csproj.CoreCompileInputs.cache
+D:\AppsVisualStudio\Academia\Academia\obj\Debug\Academia.exe
+D:\AppsVisualStudio\Academia\Academia\obj\Debug\Academia.pdb
+D:\AppsVisualStudio\Academia\Academia\obj\Debug\Academia.FrmStud.resources
+D:\Academia\Academia\bin\Debug\Academia.exe.config
+D:\Academia\Academia\bin\Debug\Academia.exe
+D:\Academia\Academia\bin\Debug\Academia.pdb
+D:\Academia\Academia\obj\Debug\Academia.csprojAssemblyReference.cache
+D:\Academia\Academia\obj\Debug\Academia.FrmMenu.resources
+D:\Academia\Academia\obj\Debug\Academia.FrmEquip.resources
+D:\Academia\Academia\obj\Debug\Academia.FrmStud.resources
+D:\Academia\Academia\obj\Debug\Academia.Properties.Resources.resources
+D:\Academia\Academia\obj\Debug\Academia.csproj.GenerateResource.cache
+D:\Academia\Academia\obj\Debug\Academia.csproj.CoreCompileInputs.cache
+D:\Academia\Academia\obj\Debug\Academia.exe
+D:\Academia\Academia\obj\Debug\Academia.pdb
+C:\Users\justl\OneDrive\Área de Trabalho\Academia\Academia\bin\Debug\Academia.exe.config
+C:\Users\justl\OneDrive\Área de Trabalho\Academia\Academia\bin\Debug\Academia.exe
+C:\Users\justl\OneDrive\Área de Trabalho\Academia\Academia\bin\Debug\Academia.pdb
+C:\Users\justl\OneDrive\Área de Trabalho\Academia\Academia\obj\Debug\Academia.csproj.AssemblyReference.cache
+C:\Users\justl\OneDrive\Área de Trabalho\Academia\Academia\obj\Debug\Academia.FrmMenu.resources
+C:\Users\justl\OneDrive\Área de Trabalho\Academia\Academia\obj\Debug\Academia.FrmEquip.resources
+C:\Users\justl\OneDrive\Área de Trabalho\Academia\Academia\obj\Debug\Academia.FrmStud.resources
+C:\Users\justl\OneDrive\Área de Trabalho\Academia\Academia\obj\Debug\Academia.Properties.Resources.resources
+C:\Users\justl\OneDrive\Área de Trabalho\Academia\Academia\obj\Debug\Academia.csproj.GenerateResource.cache
+C:\Users\justl\OneDrive\Área de Trabalho\Academia\Academia\obj\Debug\Academia.csproj.CoreCompileInputs.cache
+C:\Users\justl\OneDrive\Área de Trabalho\Academia\Academia\obj\Debug\Academia.exe
+C:\Users\justl\OneDrive\Área de Trabalho\Academia\Academia\obj\Debug\Academia.pdb
